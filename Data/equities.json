@@ -1,7 +1,7 @@
 {
   "meta": {
     "category": "Equity Indexes",
-    "generated_utc": "2026-12-05T02:09:45Z",
+    "generated_utc": "2026-12-08T06:36:29Z",
     "series_count": 4,
     "stale_series": []
   },
@@ -13,16 +13,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-03",
-        "value": 7405.98
+        "date": "2026-12-07",
+        "value": 7222.54
       },
       "YoY": {
-        "date": "2025-12-03",
-        "value": 6849.72
+        "date": "2025-12-08",
+        "value": 6846.51
       },
       "change": {
         "type": "percent",
-        "value": 8.1209
+        "value": 5.4923
       }
     },
     "NASDAQ100": {
@@ -32,16 +32,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-03",
-        "value": 27610.99
+        "date": "2026-12-07",
+        "value": 26454.18
       },
       "YoY": {
-        "date": "2025-12-03",
-        "value": 25606.54
+        "date": "2025-12-08",
+        "value": 25627.95
       },
       "change": {
         "type": "percent",
-        "value": 7.8279
+        "value": 3.2239
       }
     },
     "DJIA": {
@@ -51,16 +51,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-04",
-        "value": 50760.79
+        "date": "2026-12-07",
+        "value": 50420.61
       },
       "YoY": {
-        "date": "2025-12-04",
-        "value": 47850.94
+        "date": "2025-12-08",
+        "value": 47739.32
       },
       "change": {
         "type": "percent",
-        "value": 6.0811
+        "value": 5.6165
       }
     },
     "NIKKEI225": {
@@ -70,16 +70,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-04",
-        "value": 59944.73
+        "date": "2026-12-07",
+        "value": 59623.36
       },
       "YoY": {
-        "date": "2025-12-04",
-        "value": 51028.42
+        "date": "2025-12-08",
+        "value": 50581.94
       },
       "change": {
         "type": "percent",
-        "value": 17.4732
+        "value": 17.8748
       }
     }
   }
