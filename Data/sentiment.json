@@ -1,7 +1,7 @@
 {
   "meta": {
     "category": "Sentiment",
-    "generated_utc": "2026-12-09T04:26:41Z",
+    "generated_utc": "2026-12-10T08:40:22Z",
     "series_count": 3,
     "stale_series": []
   },
@@ -13,8 +13,8 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-07",
-        "value": 23.26
+        "date": "2026-12-08",
+        "value": 21.83
       },
       "YoY": {
         "date": "2025-12-08",
@@ -22,7 +22,7 @@
       },
       "change": {
         "type": "percent",
-        "value": 39.6158
+        "value": 31.0324
       }
     },
     "STLFSI4": {
@@ -32,16 +32,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-11-27",
-        "value": -0.143
+        "date": "2026-12-04",
+        "value": -0.4519
       },
       "YoY": {
-        "date": "2025-11-28",
-        "value": -0.3798
+        "date": "2025-12-05",
+        "value": -0.4209
       },
       "change": {
         "type": "absolute",
-        "value": 0.2368
+        "value": -0.031
       }
     },
     "UMCSENT": {

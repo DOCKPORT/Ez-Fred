@@ -1,7 +1,7 @@
 {
   "meta": {
     "category": "Commodities",
-    "generated_utc": "2026-12-09T04:26:41Z",
+    "generated_utc": "2026-12-10T08:40:22Z",
     "series_count": 7,
     "stale_series": []
   },
@@ -13,16 +13,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-01",
-        "value": 98.28
+        "date": "2026-12-08",
+        "value": 101.36
       },
       "YoY": {
-        "date": "2025-12-01",
-        "value": 64.22
+        "date": "2025-12-08",
+        "value": 63.3
       },
       "change": {
         "type": "percent",
-        "value": 53.0364
+        "value": 60.1264
       }
     },
     "DCOILWTICO": {
@@ -32,16 +32,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-01",
-        "value": 86.72
+        "date": "2026-12-08",
+        "value": 84.21
       },
       "YoY": {
-        "date": "2025-12-01",
-        "value": 59.47
+        "date": "2025-12-08",
+        "value": 59.04
       },
       "change": {
         "type": "percent",
-        "value": 45.8214
+        "value": 42.6321
       }
     },
     "GASREGW": {
