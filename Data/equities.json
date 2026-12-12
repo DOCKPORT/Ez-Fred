@@ -1,7 +1,7 @@
 {
   "meta": {
     "category": "Equity Indexes",
-    "generated_utc": "2026-12-11T09:55:22Z",
+    "generated_utc": "2026-12-12T10:21:52Z",
     "series_count": 4,
     "stale_series": []
   },
@@ -13,16 +13,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-09",
-        "value": 7258.07
+        "date": "2026-12-11",
+        "value": 7066.17
       },
       "YoY": {
-        "date": "2025-12-09",
-        "value": 6840.51
+        "date": "2025-12-11",
+        "value": 6901.0
       },
       "change": {
         "type": "percent",
-        "value": 6.1042
+        "value": 2.3934
       }
     },
     "NASDAQ100": {
@@ -32,16 +32,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-10",
-        "value": 25980.12
+        "date": "2026-12-11",
+        "value": 26312.85
       },
       "YoY": {
-        "date": "2025-12-10",
-        "value": 25776.44
+        "date": "2025-12-11",
+        "value": 25686.68
       },
       "change": {
         "type": "percent",
-        "value": 0.7902
+        "value": 2.4377
       }
     },
     "DJIA": {
@@ -51,16 +51,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-10",
-        "value": 49148.59
+        "date": "2026-12-11",
+        "value": 48993.88
       },
       "YoY": {
-        "date": "2025-12-10",
-        "value": 48057.75
+        "date": "2025-12-11",
+        "value": 48704.01
       },
       "change": {
         "type": "percent",
-        "value": 2.2699
+        "value": 0.5952
       }
     },
     "NIKKEI225": {
@@ -70,16 +70,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-10",
-        "value": 59814.04
+        "date": "2026-12-11",
+        "value": 57564.61
       },
       "YoY": {
-        "date": "2025-12-10",
-        "value": 50602.8
+        "date": "2025-12-11",
+        "value": 50148.82
       },
       "change": {
         "type": "percent",
-        "value": 18.203
+        "value": 14.7876
       }
     }
   }
