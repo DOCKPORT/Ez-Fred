@@ -1,7 +1,7 @@
 {
   "meta": {
     "category": "Commodities",
-    "generated_utc": "2026-12-15T14:51:56Z",
+    "generated_utc": "2026-12-16T09:02:04Z",
     "series_count": 7,
     "stale_series": []
   },
@@ -51,16 +51,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-07",
-        "value": 3.464
+        "date": "2026-12-14",
+        "value": 3.393
       },
       "YoY": {
-        "date": "2025-12-08",
-        "value": 2.94
+        "date": "2025-12-15",
+        "value": 2.895
       },
       "change": {
         "type": "percent",
-        "value": 17.8231
+        "value": 17.2021
       }
     },
     "PCOPPUSDM": {

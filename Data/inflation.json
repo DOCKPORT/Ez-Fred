@@ -1,7 +1,7 @@
 {
   "meta": {
     "category": "Inflation",
-    "generated_utc": "2026-12-15T14:51:56Z",
+    "generated_utc": "2026-12-16T09:02:04Z",
     "series_count": 5,
     "stale_series": []
   },
@@ -32,16 +32,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-10-01",
-        "value": 160.254
+        "date": "2026-11-01",
+        "value": 159.731
       },
       "YoY": {
-        "date": "2025-10-01",
-        "value": 150.439
+        "date": "2025-11-01",
+        "value": 151.054
       },
       "change": {
         "type": "percent",
-        "value": 6.5242
+        "value": 5.7443
       }
     },
     "PCEPILFE": {
