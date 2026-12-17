@@ -1,7 +1,7 @@
 {
   "meta": {
     "category": "Commodities",
-    "generated_utc": "2026-12-17T01:12:55Z",
+    "generated_utc": "2026-12-17T23:15:42Z",
     "series_count": 7,
     "stale_series": []
   },
@@ -70,16 +70,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-10-01",
-        "value": 14507.9736363636
+        "date": "2026-11-01",
+        "value": 13108.5580952381
       },
       "YoY": {
-        "date": "2025-10-01",
-        "value": 10739.91826086957
+        "date": "2025-11-01",
+        "value": 10812.028
       },
       "change": {
         "type": "percent",
-        "value": 35.0846
+        "value": 21.2405
       }
     },
     "PALUMUSDM": {
@@ -89,16 +89,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-10-01",
-        "value": 3060.8809090909
+        "date": "2026-11-01",
+        "value": 3091.6438095238
       },
       "YoY": {
-        "date": "2025-10-01",
-        "value": 2793.086956521739
+        "date": "2025-11-01",
+        "value": 2819.0615
       },
       "change": {
         "type": "percent",
-        "value": 9.5877
+        "value": 9.6693
       }
     },
     "PZINCUSDM": {
@@ -108,16 +108,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-10-01",
-        "value": 3817.5968181818
+        "date": "2026-11-01",
+        "value": 3734.8552380952
       },
       "YoY": {
-        "date": "2025-10-01",
-        "value": 3151.999130434783
+        "date": "2025-11-01",
+        "value": 3176.8435
       },
       "change": {
         "type": "percent",
-        "value": 21.1167
+        "value": 17.565
       }
     },
     "PNICKUSDM": {
@@ -127,16 +127,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-10-01",
-        "value": 15436.3190909091
+        "date": "2026-11-01",
+        "value": 15645.9228571429
       },
       "YoY": {
-        "date": "2025-10-01",
-        "value": 15092.11434782609
+        "date": "2025-11-01",
+        "value": 14670.7685
       },
       "change": {
         "type": "percent",
-        "value": 2.2807
+        "value": 6.6469
       }
     }
   }
