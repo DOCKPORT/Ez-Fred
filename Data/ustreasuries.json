@@ -1,7 +1,7 @@
 {
   "meta": {
     "category": "US Treasury Yields",
-    "generated_utc": "2026-12-16T09:02:04Z",
+    "generated_utc": "2026-12-17T01:12:55Z",
     "series_count": 11,
     "stale_series": []
   },
@@ -13,8 +13,8 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-14",
-        "value": 4.29
+        "date": "2026-12-15",
+        "value": 4.3
       },
       "YoY": {
         "date": "2025-12-15",
@@ -22,7 +22,7 @@
       },
       "change": {
         "type": "absolute",
-        "value": 0.52
+        "value": 0.53
       }
     },
     "DGS3MO": {
@@ -32,7 +32,7 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "value": 4.39
       },
       "YoY": {
@@ -51,7 +51,7 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "value": 4.58
       },
       "YoY": {
@@ -70,8 +70,8 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-14",
-        "value": 4.69
+        "date": "2026-12-15",
+        "value": 4.67
       },
       "YoY": {
         "date": "2025-12-15",
@@ -79,7 +79,7 @@
       },
       "change": {
         "type": "absolute",
-        "value": 1.17
+        "value": 1.15
       }
     },
     "DGS2": {
@@ -89,8 +89,8 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-14",
-        "value": 4.72
+        "date": "2026-12-15",
+        "value": 4.67
       },
       "YoY": {
         "date": "2025-12-15",
@@ -98,7 +98,7 @@
       },
       "change": {
         "type": "absolute",
-        "value": 1.21
+        "value": 1.16
       }
     },
     "DGS3": {
@@ -108,8 +108,8 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-14",
-        "value": 4.7
+        "date": "2026-12-15",
+        "value": 4.66
       },
       "YoY": {
         "date": "2025-12-15",
@@ -117,7 +117,7 @@
       },
       "change": {
         "type": "absolute",
-        "value": 1.14
+        "value": 1.1
       }
     },
     "DGS5": {
@@ -127,8 +127,8 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-14",
-        "value": 4.7
+        "date": "2026-12-15",
+        "value": 4.66
       },
       "YoY": {
         "date": "2025-12-15",
@@ -136,7 +136,7 @@
       },
       "change": {
         "type": "absolute",
-        "value": 0.97
+        "value": 0.93
       }
     },
     "DGS7": {
@@ -146,8 +146,8 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-14",
-        "value": 4.76
+        "date": "2026-12-15",
+        "value": 4.73
       },
       "YoY": {
         "date": "2025-12-15",
@@ -155,7 +155,7 @@
       },
       "change": {
         "type": "absolute",
-        "value": 0.82
+        "value": 0.79
       }
     },
     "DGS10": {
@@ -165,8 +165,8 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-14",
-        "value": 4.86
+        "date": "2026-12-15",
+        "value": 4.84
       },
       "YoY": {
         "date": "2025-12-15",
@@ -174,7 +174,7 @@
       },
       "change": {
         "type": "absolute",
-        "value": 0.68
+        "value": 0.66
       }
     },
     "DGS20": {
@@ -184,8 +184,8 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-14",
-        "value": 5.28
+        "date": "2026-12-15",
+        "value": 5.27
       },
       "YoY": {
         "date": "2025-12-15",
@@ -193,7 +193,7 @@
       },
       "change": {
         "type": "absolute",
-        "value": 0.48
+        "value": 0.47
       }
     },
     "DGS30": {
@@ -203,7 +203,7 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "value": 5.24
       },
       "YoY": {

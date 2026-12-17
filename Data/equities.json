@@ -1,7 +1,7 @@
 {
   "meta": {
     "category": "Equity Indexes",
-    "generated_utc": "2026-12-16T09:02:04Z",
+    "generated_utc": "2026-12-17T01:12:55Z",
     "series_count": 4,
     "stale_series": []
   },
@@ -51,16 +51,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-15",
-        "value": 47713.51
+        "date": "2026-12-16",
+        "value": 47916.42
       },
       "YoY": {
-        "date": "2025-12-15",
-        "value": 48416.56
+        "date": "2025-12-16",
+        "value": 48114.26
       },
       "change": {
         "type": "percent",
-        "value": -1.4521
+        "value": -0.4112
       }
     },
     "NIKKEI225": {
@@ -70,16 +70,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-15",
-        "value": 58198.21
+        "date": "2026-12-16",
+        "value": 58033.11
       },
       "YoY": {
-        "date": "2025-12-15",
-        "value": 50168.11
+        "date": "2025-12-16",
+        "value": 49383.29
       },
       "change": {
         "type": "percent",
-        "value": 16.0064
+        "value": 17.5157
       }
     }
   }
