@@ -1,7 +1,7 @@
 {
   "meta": {
     "category": "Monetary Policy",
-    "generated_utc": "2026-12-17T23:15:42Z",
+    "generated_utc": "2026-12-18T23:14:24Z",
     "series_count": 3,
     "stale_series": []
   },
@@ -13,11 +13,11 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "value": 4.25
       },
       "YoY": {
-        "date": "2025-12-17",
+        "date": "2025-12-18",
         "value": 3.75
       },
       "change": {
@@ -32,11 +32,11 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "value": 4.14
       },
       "YoY": {
-        "date": "2025-12-16",
+        "date": "2025-12-17",
         "value": 3.64
       },
       "change": {
@@ -51,11 +51,11 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "value": 4.0
       },
       "YoY": {
-        "date": "2025-12-17",
+        "date": "2025-12-18",
         "value": 3.5
       },
       "change": {
