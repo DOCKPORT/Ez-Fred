@@ -1,7 +1,7 @@
 {
   "meta": {
     "category": "Inflation",
-    "generated_utc": "2026-12-23T00:03:44Z",
+    "generated_utc": "2026-12-23T23:55:11Z",
     "series_count": 5,
     "stale_series": []
   },
@@ -51,16 +51,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-10-01",
-        "value": 131.312
+        "date": "2026-11-01",
+        "value": 131.71
       },
       "YoY": {
-        "date": "2025-10-01",
-        "value": 127.165
+        "date": "2025-11-01",
+        "value": 127.363
       },
       "change": {
         "type": "percent",
-        "value": 3.2611
+        "value": 3.4131
       }
     },
     "CPILFESL": {
@@ -89,16 +89,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-10-01",
-        "value": 132.703
+        "date": "2026-11-01",
+        "value": 132.847
       },
       "YoY": {
-        "date": "2025-10-01",
-        "value": 127.79
+        "date": "2025-11-01",
+        "value": 128.045
       },
       "change": {
         "type": "percent",
-        "value": 3.8446
+        "value": 3.7502
       }
     }
   }
