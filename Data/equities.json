@@ -1,7 +1,7 @@
 {
   "meta": {
     "category": "Equity Indexes",
-    "generated_utc": "2026-12-23T23:55:11Z",
+    "generated_utc": "2026-12-24T23:50:51Z",
     "series_count": 4,
     "stale_series": []
   },
@@ -13,16 +13,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-22",
-        "value": 7318.07
+        "date": "2026-12-23",
+        "value": 7378.44
       },
       "YoY": {
-        "date": "2025-12-22",
-        "value": 6878.49
+        "date": "2025-12-23",
+        "value": 6909.79
       },
       "change": {
         "type": "percent",
-        "value": 6.3906
+        "value": 6.7824
       }
     },
     "NASDAQ100": {
@@ -32,16 +32,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-22",
-        "value": 27528.26
+        "date": "2026-12-23",
+        "value": 27865.04
       },
       "YoY": {
-        "date": "2025-12-22",
-        "value": 25461.7
+        "date": "2025-12-23",
+        "value": 25587.83
       },
       "change": {
         "type": "percent",
-        "value": 8.1163
+        "value": 8.8996
       }
     },
     "DJIA": {
@@ -51,16 +51,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-23",
-        "value": 50106.46
+        "date": "2026-12-24",
+        "value": 50539.15
       },
       "YoY": {
-        "date": "2025-12-23",
-        "value": 48442.41
+        "date": "2025-12-24",
+        "value": 48731.16
       },
       "change": {
         "type": "percent",
-        "value": 3.4351
+        "value": 3.7101
       }
     },
     "NIKKEI225": {
@@ -70,16 +70,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-23",
-        "value": 60196.63
+        "date": "2026-12-24",
+        "value": 60615.39
       },
       "YoY": {
-        "date": "2025-12-23",
-        "value": 50412.87
+        "date": "2025-12-24",
+        "value": 50344.1
       },
       "change": {
         "type": "percent",
-        "value": 19.4073
+        "value": 20.4022
       }
     }
   }

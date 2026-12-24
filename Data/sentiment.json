@@ -1,7 +1,7 @@
 {
   "meta": {
     "category": "Sentiment",
-    "generated_utc": "2026-12-23T23:55:11Z",
+    "generated_utc": "2026-12-24T23:50:51Z",
     "series_count": 3,
     "stale_series": []
   },
@@ -13,16 +13,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-22",
-        "value": 17.35
+        "date": "2026-12-23",
+        "value": 15.68
       },
       "YoY": {
-        "date": "2025-12-22",
-        "value": 14.08
+        "date": "2025-12-23",
+        "value": 14.0
       },
       "change": {
         "type": "percent",
-        "value": 23.2244
+        "value": 12.0
       }
     },
     "STLFSI4": {
