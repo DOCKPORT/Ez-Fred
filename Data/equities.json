@@ -1,7 +1,7 @@
 {
   "meta": {
     "category": "Equity Indexes",
-    "generated_utc": "2026-12-24T23:50:51Z",
+    "generated_utc": "2026-12-25T23:37:50Z",
     "series_count": 4,
     "stale_series": []
   },
@@ -32,16 +32,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-23",
-        "value": 27865.04
+        "date": "2026-12-24",
+        "value": 28003.51
       },
       "YoY": {
-        "date": "2025-12-23",
-        "value": 25587.83
+        "date": "2025-12-24",
+        "value": 25656.15
       },
       "change": {
         "type": "percent",
-        "value": 8.8996
+        "value": 9.1493
       }
     },
     "DJIA": {
@@ -70,16 +70,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-24",
-        "value": 60615.39
+        "date": "2026-12-25",
+        "value": 60245.04
       },
       "YoY": {
-        "date": "2025-12-24",
-        "value": 50344.1
+        "date": "2025-12-25",
+        "value": 50407.79
       },
       "change": {
         "type": "percent",
-        "value": 20.4022
+        "value": 19.5153
       }
     }
   }
