@@ -1,7 +1,7 @@
 {
   "meta": {
     "category": "Equity Indexes",
-    "generated_utc": "2026-12-30T01:00:50Z",
+    "generated_utc": "2026-12-31T00:44:21Z",
     "series_count": 4,
     "stale_series": []
   },
@@ -13,8 +13,8 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-28",
-        "value": 7418.97
+        "date": "2026-12-29",
+        "value": 7393.4
       },
       "YoY": {
         "date": "2025-12-29",
@@ -22,7 +22,7 @@
       },
       "change": {
         "type": "percent",
-        "value": 7.4319
+        "value": 7.0617
       }
     },
     "NASDAQ100": {
@@ -32,8 +32,8 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-28",
-        "value": 27924.63
+        "date": "2026-12-29",
+        "value": 27755.77
       },
       "YoY": {
         "date": "2025-12-29",
@@ -41,7 +41,7 @@
       },
       "change": {
         "type": "percent",
-        "value": 9.3987
+        "value": 8.7372
       }
     },
     "DJIA": {
@@ -51,16 +51,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-29",
-        "value": 50455.94
+        "date": "2026-12-30",
+        "value": 49962.51
       },
       "YoY": {
-        "date": "2025-12-29",
-        "value": 48461.93
+        "date": "2025-12-30",
+        "value": 48367.06
       },
       "change": {
         "type": "percent",
-        "value": 4.1146
+        "value": 3.2986
       }
     },
     "NIKKEI225": {
@@ -70,16 +70,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-29",
-        "value": 60755.81
+        "date": "2026-12-30",
+        "value": 61060.46
       },
       "YoY": {
-        "date": "2025-12-29",
-        "value": 50526.92
+        "date": "2025-12-30",
+        "value": 50339.48
       },
       "change": {
         "type": "percent",
-        "value": 20.2444
+        "value": 21.2974
       }
     }
   }

@@ -1,7 +1,7 @@
 {
   "meta": {
     "category": "US Treasury Yields",
-    "generated_utc": "2026-12-30T01:00:50Z",
+    "generated_utc": "2026-12-31T00:44:21Z",
     "series_count": 11,
     "stale_series": []
   },
@@ -13,8 +13,8 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-28",
-        "value": 4.36
+        "date": "2026-12-29",
+        "value": 4.34
       },
       "YoY": {
         "date": "2025-12-29",
@@ -22,7 +22,7 @@
       },
       "change": {
         "type": "absolute",
-        "value": 0.67
+        "value": 0.65
       }
     },
     "DGS3MO": {
@@ -32,8 +32,8 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-28",
-        "value": 4.5
+        "date": "2026-12-29",
+        "value": 4.47
       },
       "YoY": {
         "date": "2025-12-29",
@@ -41,7 +41,7 @@
       },
       "change": {
         "type": "absolute",
-        "value": 0.82
+        "value": 0.79
       }
     },
     "DGS6MO": {
@@ -51,8 +51,8 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-28",
-        "value": 4.64
+        "date": "2026-12-29",
+        "value": 4.63
       },
       "YoY": {
         "date": "2025-12-29",
@@ -60,7 +60,7 @@
       },
       "change": {
         "type": "absolute",
-        "value": 1.05
+        "value": 1.04
       }
     },
     "DGS1": {
@@ -70,7 +70,7 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "value": 4.75
       },
       "YoY": {
@@ -89,7 +89,7 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "value": 4.85
       },
       "YoY": {
@@ -108,8 +108,8 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-28",
-        "value": 4.85
+        "date": "2026-12-29",
+        "value": 4.86
       },
       "YoY": {
         "date": "2025-12-29",
@@ -117,7 +117,7 @@
       },
       "change": {
         "type": "absolute",
-        "value": 1.34
+        "value": 1.35
       }
     },
     "DGS5": {
@@ -127,8 +127,8 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-28",
-        "value": 4.87
+        "date": "2026-12-29",
+        "value": 4.89
       },
       "YoY": {
         "date": "2025-12-29",
@@ -136,7 +136,7 @@
       },
       "change": {
         "type": "absolute",
-        "value": 1.2
+        "value": 1.22
       }
     },
     "DGS7": {
@@ -146,8 +146,8 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-28",
-        "value": 4.94
+        "date": "2026-12-29",
+        "value": 4.97
       },
       "YoY": {
         "date": "2025-12-29",
@@ -155,7 +155,7 @@
       },
       "change": {
         "type": "absolute",
-        "value": 1.06
+        "value": 1.09
       }
     },
     "DGS10": {
@@ -165,8 +165,8 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-28",
-        "value": 5.04
+        "date": "2026-12-29",
+        "value": 5.07
       },
       "YoY": {
         "date": "2025-12-29",
@@ -174,7 +174,7 @@
       },
       "change": {
         "type": "absolute",
-        "value": 0.92
+        "value": 0.95
       }
     },
     "DGS20": {
@@ -184,8 +184,8 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-28",
-        "value": 5.47
+        "date": "2026-12-29",
+        "value": 5.49
       },
       "YoY": {
         "date": "2025-12-29",
@@ -193,7 +193,7 @@
       },
       "change": {
         "type": "absolute",
-        "value": 0.72
+        "value": 0.74
       }
     },
     "DGS30": {
@@ -203,8 +203,8 @@
         "suffix": "%"
       },
       "latest": {
-        "date": "2026-12-28",
-        "value": 5.44
+        "date": "2026-12-29",
+        "value": 5.46
       },
       "YoY": {
         "date": "2025-12-29",
@@ -212,7 +212,7 @@
       },
       "change": {
         "type": "absolute",
-        "value": 0.64
+        "value": 0.66
       }
     }
   }
