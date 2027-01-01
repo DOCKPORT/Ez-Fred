@@ -41,6 +41,12 @@ jobs:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python3 Script/sp500annual.py
 
+      - name: Fetch US Treasury daily data
+        if: always()
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python3 Script/ustreasury_daily.py
+
       - name: Commit and push changed data
         if: always()
         run: |
