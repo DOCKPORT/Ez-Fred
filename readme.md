@@ -33,6 +33,20 @@ One JSON file per category, served via raw.githubusercontent.com:
 - https://raw.githubusercontent.com/DOCKPORT/Ez-Fred/main/Data/labor.json
 - https://raw.githubusercontent.com/DOCKPORT/Ez-Fred/main/Data/sp500_annual.json
 
+One JSON file per US Treasury yield series, in the ustreasuries folder:
+
+- https://raw.githubusercontent.com/DOCKPORT/Ez-Fred/main/Data/ustreasuries/DGS1MO.json
+- https://raw.githubusercontent.com/DOCKPORT/Ez-Fred/main/Data/ustreasuries/DGS3MO.json
+- https://raw.githubusercontent.com/DOCKPORT/Ez-Fred/main/Data/ustreasuries/DGS6MO.json
+- https://raw.githubusercontent.com/DOCKPORT/Ez-Fred/main/Data/ustreasuries/DGS1.json
+- https://raw.githubusercontent.com/DOCKPORT/Ez-Fred/main/Data/ustreasuries/DGS2.json
+- https://raw.githubusercontent.com/DOCKPORT/Ez-Fred/main/Data/ustreasuries/DGS3.json
+- https://raw.githubusercontent.com/DOCKPORT/Ez-Fred/main/Data/ustreasuries/DGS5.json
+- https://raw.githubusercontent.com/DOCKPORT/Ez-Fred/main/Data/ustreasuries/DGS7.json
+- https://raw.githubusercontent.com/DOCKPORT/Ez-Fred/main/Data/ustreasuries/DGS10.json
+- https://raw.githubusercontent.com/DOCKPORT/Ez-Fred/main/Data/ustreasuries/DGS20.json
+- https://raw.githubusercontent.com/DOCKPORT/Ez-Fred/main/Data/ustreasuries/DGS30.json
+
 ## JSON format
 
 Each file has two top-level keys: `meta` and `series`.
@@ -129,6 +143,14 @@ Calendar-year returns for the S&P 500 index. This file has a different shape tha
 - Base is the prior year close. For 2017 it is the first entry of 2017. Change is a percent.
 - `ytd`: the current year so far, with year, base_date, base, latest_date, latest, change. Change is null until the first trading day.
 - Each run updates the current year and the previous year only.
+
+## US Treasury Daily Yields (ustreasuries/)
+
+One JSON file per series, at `Data/ustreasuries/<series_id>.json`. Each file holds every daily yield value from FRED.
+
+- `meta`: generated_utc, source (`FRED`), series_id, name, unit (`percent`), count, first_date, last_date, columns (`date`, `value`).
+- `history`: one compact pair per line, `[ "date", value ]`, sorted by date.
+- Placeholders are dropped. Each run fetches from the last stored date and appends new entries.
 
 ## Data source
 Source: https://fred.stlouisfed.org/
