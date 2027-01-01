@@ -1,7 +1,7 @@
 {
   "meta": {
     "category": "Labor Market",
-    "generated_utc": "2026-12-31T00:44:21Z",
+    "generated_utc": "2027-01-01T01:01:33Z",
     "series_count": 7,
     "stale_series": []
   },
@@ -51,16 +51,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-19",
-        "value": 181000.0
+        "date": "2026-12-26",
+        "value": 188000.0
       },
       "YoY": {
-        "date": "2025-12-20",
-        "value": 215000.0
+        "date": "2025-12-27",
+        "value": 203000.0
       },
       "change": {
         "type": "percent",
-        "value": -15.814
+        "value": -7.3892
       }
     },
     "CCSA": {
@@ -70,16 +70,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-12",
-        "value": 1652000.0
+        "date": "2026-12-19",
+        "value": 1637000.0
       },
       "YoY": {
-        "date": "2025-12-13",
-        "value": 1910000.0
+        "date": "2025-12-20",
+        "value": 1860000.0
       },
       "change": {
         "type": "percent",
-        "value": -13.5079
+        "value": -11.9892
       }
     },
     "JTSJOL": {
