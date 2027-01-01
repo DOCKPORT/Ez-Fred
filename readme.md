@@ -31,6 +31,7 @@ One JSON file per category, served via raw.githubusercontent.com:
 - https://raw.githubusercontent.com/DOCKPORT/Ez-Fred/main/Data/commodities.json
 - https://raw.githubusercontent.com/DOCKPORT/Ez-Fred/main/Data/equities.json
 - https://raw.githubusercontent.com/DOCKPORT/Ez-Fred/main/Data/labor.json
+- https://raw.githubusercontent.com/DOCKPORT/Ez-Fred/main/Data/sp500_annual.json
 
 ## JSON format
 
@@ -117,6 +118,17 @@ When a fetch fails, the script retries the request four times. If every attempt 
 - DJIA — Dow Jones Ind. Avg.
 - NIKKEI225 — Nikkei 225
 
+
+## SP500 Annual Performance (sp500_annual.json)
+
+Calendar-year returns for the S&P 500 index. This file has a different shape than the category files.
+
+- `meta`: generated_utc, source (`FRED`), change_unit (`percent`), series_count, year_count, first_date, last_date.
+- `series.SP500`: name, prefix, `history`, `ytd`.
+- `history`: one record per year. Each record holds year, base_date, base, close_date, close, change.
+- Base is the prior year close. For 2017 it is the first entry of 2017. Change is a percent.
+- `ytd`: the current year so far, with year, base_date, base, latest_date, latest, change. Change is null until the first trading day.
+- Each run updates the current year and the previous year only.
 
 ## Data source
 Source: https://fred.stlouisfed.org/
