@@ -1,0 +1,37 @@
+{
+ "meta": {
+  "generated_utc": "2027-01-01T21:27:08Z",
+  "source": "FRED",
+  "change_unit": "percent",
+  "series_count": 1,
+  "year_count": 10,
+  "first_date": "2017-01-03",
+  "last_date": "2026-12-30"
+ },
+ "series": {
+  "SP500": {
+   "name": "S&P 500 Index",
+   "prefix": "$",
+   "history": [
+    { "year": 2017, "base_date": "2017-01-03", "base": 2257.83, "close_date": "2017-12-29", "close": 2673.61, "change": 18.415 },
+    { "year": 2018, "base_date": "2017-12-29", "base": 2673.61, "close_date": "2018-12-31", "close": 2506.85, "change": -6.2373 },
+    { "year": 2019, "base_date": "2018-12-31", "base": 2506.85, "close_date": "2019-12-31", "close": 3230.78, "change": 28.8781 },
+    { "year": 2020, "base_date": "2019-12-31", "base": 3230.78, "close_date": "2020-12-31", "close": 3756.07, "change": 16.2589 },
+    { "year": 2021, "base_date": "2020-12-31", "base": 3756.07, "close_date": "2021-12-31", "close": 4766.18, "change": 26.8927 },
+    { "year": 2022, "base_date": "2021-12-31", "base": 4766.18, "close_date": "2022-12-30", "close": 3839.5, "change": -19.4428 },
+    { "year": 2023, "base_date": "2022-12-30", "base": 3839.5, "close_date": "2023-12-29", "close": 4769.83, "change": 24.2305 },
+    { "year": 2024, "base_date": "2023-12-29", "base": 4769.83, "close_date": "2024-12-31", "close": 5881.63, "change": 23.309 },
+    { "year": 2025, "base_date": "2024-12-31", "base": 5881.63, "close_date": "2025-12-31", "close": 6845.5, "change": 16.3878 },
+    { "year": 2026, "base_date": "2025-12-31", "base": 6845.5, "close_date": "2026-12-30", "close": 7331.44, "change": 7.0987 }
+   ],
+   "ytd": {
+    "year": 2027,
+    "base_date": "2026-12-30",
+    "base": 7331.44,
+    "latest_date": "2026-12-30",
+    "latest": 7331.44,
+    "change": null
+   }
+  }
+ }
+}

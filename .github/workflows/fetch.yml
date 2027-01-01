@@ -35,6 +35,12 @@ jobs:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python3 Script/runfred.py
 
+      - name: Fetch SP500 annual data
+        if: always()
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python3 Script/sp500annual.py
+
       - name: Commit and push changed data
         if: always()
         run: |

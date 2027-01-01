@@ -81,3 +81,17 @@ FRED_SERIES_CONFIG = {
         },
     },
 }
+
+# Annual performance configuration for Ez-Fred.
+# Each entry writes its own JSON file in the Data folder.
+# The output key is the file name without the extension.
+# For example "sp500_annual" writes sp500_annual.json.
+FRED_ANNUAL_CONFIG = {
+    "sp500_annual": {
+        "series_id": "SP500",
+        "name": "S&P 500 Index",
+        "category": "S&P 500 Annual Performance",
+        "prefix": "$",
+        "suffix": "",
+    },
+}
