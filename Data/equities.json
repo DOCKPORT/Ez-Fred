@@ -1,7 +1,7 @@
 {
   "meta": {
     "category": "Equity Indexes",
-    "generated_utc": "2027-01-01T01:01:33Z",
+    "generated_utc": "2027-01-02T00:59:33Z",
     "series_count": 4,
     "stale_series": []
   },
@@ -32,16 +32,16 @@
         "suffix": ""
       },
       "latest": {
-        "date": "2026-12-30",
-        "value": 27555.18
+        "date": "2026-12-31",
+        "value": 27264.36
       },
       "YoY": {
-        "date": "2025-12-30",
-        "value": 25462.56
+        "date": "2025-12-31",
+        "value": 25249.85
       },
       "change": {
         "type": "percent",
-        "value": 8.2184
+        "value": 7.9783
       }
     },
     "DJIA": {
